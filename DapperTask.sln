@@ -5,6 +5,10 @@ VisualStudioVersion = 17.2.32630.192
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperTask", "DapperTask\DapperTask.csproj", "{97293B4A-949C-4037-A26C-1375DDC1F8B4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperRelationships", "DapperRelationships\DapperRelationships.csproj", "{AEE72AAA-A9D6-4F91-8862-B336280BD33C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperRelationships.Tests", "DapperRelationships.Tests\DapperRelationships.Tests.csproj", "{83B06C04-9C07-4B08-8CA7-4A61C301D26D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{97293B4A-949C-4037-A26C-1375DDC1F8B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{97293B4A-949C-4037-A26C-1375DDC1F8B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{97293B4A-949C-4037-A26C-1375DDC1F8B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEE72AAA-A9D6-4F91-8862-B336280BD33C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEE72AAA-A9D6-4F91-8862-B336280BD33C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEE72AAA-A9D6-4F91-8862-B336280BD33C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEE72AAA-A9D6-4F91-8862-B336280BD33C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83B06C04-9C07-4B08-8CA7-4A61C301D26D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83B06C04-9C07-4B08-8CA7-4A61C301D26D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83B06C04-9C07-4B08-8CA7-4A61C301D26D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83B06C04-9C07-4B08-8CA7-4A61C301D26D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

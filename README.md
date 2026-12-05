@@ -24,3 +24,35 @@ The product form checks that the name and country are filled in and that the cos
 - `Form1` — main window with the product list.
 - `Form2` — add/edit dialog.
 - `Database/CreateCatalog.sql` — database schema and sample data.
+
+---
+
+# DapperRelationships (final task)
+
+A console app that reads the three kinds of table relationships with **Dapper multi-mapping**
+(`Query<TFirst, TSecond, TResult>` with `splitOn: "Id"`).
+
+| Relationship | Tables | Method |
+|---|---|---|
+| One to One | `Countries` ↔ `Capitals` | `GetCountriesWithCapitals()` |
+| One to Many | `Categories` → `Products` | `GetCategoriesWithProducts()`, `GetProductsWithCategory()` |
+| Many to Many | `Authors` ↔ `Books` via `AuthorBook` | `GetAuthorsWithBooks()`, `GetBooksWithAuthors()` |
+
+For one-to-many and many-to-many, a dictionary keyed by `Id` collects the joined rows so every
+category/author/book appears once and shared objects are reused.
+
+## Run
+1. Run `Database/DapperRelationships.sql` in SQL Server Management Studio.
+2. `dotnet run --project DapperRelationships` (uses `Data Source=.`), or pass your own connection string:
+   `dotnet run --project DapperRelationships -- "Data Source=.\SQLEXPRESS;Initial Catalog=DapperRelationships;Integrated Security=True;TrustServerCertificate=True;"`
+
+Expected output starts with:
+```
+=== One to One: Countries and Capitals ===
+Azerbaijan -> Baku
+Turkey -> Ankara
+Norway -> Oslo
+```
+
+## Tests
+`dotnet test DapperRelationships.Tests` — runs the same queries against an in-memory SQLite copy of the tables.
